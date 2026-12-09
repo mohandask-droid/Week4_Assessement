@@ -1,0 +1,16 @@
+{
+  "answerable": [
+    {"question": "How many days of sick leave can an employee take per calendar year?", "expected_page": 7},
+    {"question": "How long is the probation period?", "expected_page": 4},
+    {"question": "How many days of paid paternity leave do new fathers receive?", "expected_page": 9},
+    {"question": "What is the notice period for confirmed employees?", "expected_page": 20},
+    {"question": "How much can an employee claim per year for approved courses and certifications?", "expected_page": 12},
+    {"question": "How many days of annual leave do employees get?", "expected_page": 7}
+  ],
+  "unanswerable": [
+    {"question": "What is the company's stock option policy?"},
+    {"question": "Does the company offer a gym membership?"},
+    {"question": "How many weeks of sabbatical leave can an employee take?"},
+    {"question": "What is the capital of France?"}
+  ]
+}
