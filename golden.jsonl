@@ -1,0 +1,12 @@
+{"ticket": "I was charged twice for my subscription this month.", "category": "Billing"}
+{"ticket": "Please send me a copy of last month's invoice.", "category": "Billing"}
+{"ticket": "My refund for the cancelled order still has not arrived.", "category": "Billing"}
+{"ticket": "Why did my card get declined when I tried to upgrade my plan?", "category": "Billing"}
+{"ticket": "The app crashes every time I open the reports page.", "category": "Technical"}
+{"ticket": "I get a 500 error when I upload a file larger than 10 MB.", "category": "Technical"}
+{"ticket": "The dashboard is extremely slow and charts never load.", "category": "Technical"}
+{"ticket": "The API returns a timeout when I call the export endpoint.", "category": "Technical"}
+{"ticket": "I forgot my password and the reset email never arrives.", "category": "Account"}
+{"ticket": "How do I change the email address linked to my profile?", "category": "Account"}
+{"ticket": "I want to delete my account and all my data.", "category": "Account"}
+{"ticket": "I can't log in because the two-factor code is not working.", "category": "Account"}
