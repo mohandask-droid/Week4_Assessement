@@ -15,11 +15,11 @@ _collection = chromadb.PersistentClient(path="chroma_db").get_collection(
     "manual", embedding_function=embedding_functions.DefaultEmbeddingFunction()
 )
 
-RAG_PROMPT = """You are a product-manual assistant.
+RAG_PROMPT = """You are an HR-policy assistant.
 Answer ONLY using the context provided below.
-If the answer is not clearly stated in the context, reply exactly: I don't know.
+If the question uses different wording from the document (for example "annual leave" when the document says "casual leave" or "earned leave"), answer from the closest matching policy and name that policy.
+If the answer is not stated in the context, reply exactly: I don't know.
 Do not use outside knowledge. Do not guess. Keep the answer short and factual."""
-
 
 def strip_think(text):
     return re.sub(r"<think>.*?</think>", "", text or "", flags=re.DOTALL).strip()
