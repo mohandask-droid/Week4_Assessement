@@ -1,0 +1,5 @@
+.env
+venv/
+__pycache__/
+orders.db
+output.txt
